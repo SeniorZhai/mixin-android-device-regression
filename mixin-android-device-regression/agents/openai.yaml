@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mixin Android Device Regression"
+  short_description: "Verify dated Mixin Android changes on device"
+  default_prompt: "Use $mixin-android-device-regression to verify Mixin Android changes on a physical device from logout through new-account registration."
